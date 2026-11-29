@@ -30,7 +30,7 @@
 
       programs.nh.flake = "${config.users.users.wlmiii.home}/nixos-config";
 
-      stylix.image = ./assets/autumn_painting.jpg;
+      stylix.image = ./assets/winter_at_the_sognefjord.jpg;
 
       services.syncthing.settings = {
         devices.aurum = {

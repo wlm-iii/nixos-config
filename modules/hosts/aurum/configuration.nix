@@ -38,7 +38,7 @@
         capabilities = "CAP_PERFMON=+ep";
       };
 
-      stylix.image = ./assets/autumn_mountains_painting.jpg;
+      stylix.image = ./assets/church_view_from_olana_in_the_snow.jpg;
 
       services.syncthing.settings = {
         devices.argentum = {
