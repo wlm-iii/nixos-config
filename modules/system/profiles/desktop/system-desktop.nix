@@ -47,6 +47,7 @@
       keepassxc
       kitty
       libreoffice
+      localsend
       mgba
       mullvad-browser
       pdf-utils
