@@ -1,5 +1,5 @@
 {
-  flake.modules.homeManager.pi-agent =
+  flake.modules.homeManager.pi =
     {
       pkgs,
       ...
@@ -10,7 +10,7 @@
 
         settings = {
           defaultProvider = "openai";
-          defaultModel = "gpt-6.2-sol";
+          defaultModel = "gpt-6.3-astra";
           defaultThinkingLevel = "high";
           enableInstallTelemetry = false;
           tuiMode = "regular";

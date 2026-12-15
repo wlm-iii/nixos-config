@@ -37,6 +37,7 @@
       blanket
       brave
       chatgpt
+      codex
       discord
       discordo
       dolphin
@@ -51,6 +52,7 @@
       mgba
       mullvad-browser
       pdf-utils
+      pi
       prismlauncher
       qt
       rofi

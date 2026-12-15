@@ -17,12 +17,15 @@
       };
 
       home.packages = with pkgs; [
+        asm-lsp
+        black
         clang-tools
         fd
         fzf
         gcc
         gnumake
         lua-language-server
+        nasmfmt
         nil
         nixd
         nixfmt
