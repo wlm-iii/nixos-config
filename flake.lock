@@ -283,11 +283,11 @@
     "nvim-config": {
       "flake": false,
       "locked": {
-        "lastModified": 1792718602,
-        "narHash": "sha256-p0v7nJ0cr5+YUwC9DFSnG6y1Shf0wcwX+Xh2fWwlPkQ=",
+        "lastModified": 1797206241,
+        "narHash": "sha256-I8FkE8j3ZomCwaAp0P6Ih7FvZMDQRLfPeV46YW732vk=",
         "owner": "wlm-iii",
         "repo": "nvim-config",
-        "rev": "881191d08d082ab1fc82fa204dd8b089fe9f7589",
+        "rev": "832468077ef0956e76c41c695c81bef641498626",
         "type": "github"
       },
       "original": {
