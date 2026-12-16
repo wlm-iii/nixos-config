@@ -27,10 +27,11 @@
       eza
       fastfetch
       gh
+      lazygit
+      md-tui
       neovim
       python
       rustup
-      lazygit
       shell
       terminal-toys
       tmux
