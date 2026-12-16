@@ -1,7 +1,7 @@
 {
   flake-file.inputs = {
-    nvim-config = {
-      url = "github:wlm-iii/nvim-config";
+    deadcolumn = {
+      url = "github:Bekaboo/deadcolumn.nvim";
       flake = false;
     };
   };

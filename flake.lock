@@ -68,6 +68,22 @@
         "type": "github"
       }
     },
+    "deadcolumn": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794747134,
+        "narHash": "sha256-w7rNw6nZvZQzjyqzX2DJ3a+n1c1re6KFFZx3KoB1vHk=",
+        "owner": "Bekaboo",
+        "repo": "deadcolumn.nvim",
+        "rev": "3610f79f69d0a1c5be2f00c567474a4577bd4ca8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Bekaboo",
+        "repo": "deadcolumn.nvim",
+        "type": "github"
+      }
+    },
     "firefox-gnome-theme": {
       "flake": false,
       "locked": {
@@ -280,31 +296,15 @@
         "type": "github"
       }
     },
-    "nvim-config": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797206241,
-        "narHash": "sha256-I8FkE8j3ZomCwaAp0P6Ih7FvZMDQRLfPeV46YW732vk=",
-        "owner": "wlm-iii",
-        "repo": "nvim-config",
-        "rev": "832468077ef0956e76c41c695c81bef641498626",
-        "type": "github"
-      },
-      "original": {
-        "owner": "wlm-iii",
-        "repo": "nvim-config",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
+        "deadcolumn": "deadcolumn",
         "flake-file": "flake-file",
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
         "import-tree": "import-tree",
         "nixpkgs": "nixpkgs",
         "nixpkgs-stable": "nixpkgs-stable",
-        "nvim-config": "nvim-config",
         "stylix": "stylix"
       }
     },

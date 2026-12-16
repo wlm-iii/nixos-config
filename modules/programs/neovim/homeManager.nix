@@ -1,8 +1,4 @@
 {
-  inputs,
-  ...
-}:
-{
   flake.modules.homeManager.neovim =
     {
       pkgs,
@@ -14,6 +10,8 @@
         defaultEditor = true;
         withPython3 = false;
         withRuby = false;
+
+        initLua = builtins.readFile ./assets/init.lua;
       };
 
       home.packages = with pkgs; [
@@ -36,7 +34,9 @@
         websocat
       ];
 
-      xdg.configFile.nvim.source = inputs.nvim-config;
+      xdg.configFile."nvim/lua".source = ./assets/lua;
+
+      stylix.targets.neovim.enable = false;
 
       programs.zsh.shellAliases = {
         nv = "nvim";
