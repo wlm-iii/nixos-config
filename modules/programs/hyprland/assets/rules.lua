@@ -81,6 +81,12 @@ hl.window_rule({
     opacity = .9
 })
 
+hl.window_rule({
+    name = "keep-games-rendering",
+    match = {workspace = "special:games" },
+    render_unfocused = true,
+})
+
 -- hl.window_rule({
 --     name = "make vesktop translucent",
 --     match = {
