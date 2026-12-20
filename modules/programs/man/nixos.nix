@@ -13,6 +13,8 @@
       environment.systemPackages = with pkgs; [
         man-pages
         man-pages-posix
+        stdman
+        stdmanpages
       ];
     };
 }
