@@ -61,6 +61,15 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "float-firefox-picture-in-picture",
+    match = {
+        class = "^[Ff]irefox$",
+        title = "^Picture-in-Picture$",
+    },
+    float = true,
+})
+
+hl.window_rule({
     name = "float-keepassxc-access-request",
     match = {
         initial_class = [[^org\.keepassxc\.KeePassXC$]],
