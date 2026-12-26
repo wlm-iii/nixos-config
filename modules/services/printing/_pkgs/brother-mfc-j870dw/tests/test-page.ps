@@ -1,0 +1,35 @@
+%!PS-Adobe-3.0
+%%Title: MFC-J870DW color, quality and duplex check
+%%Pages: 2
+%%BoundingBox: 0 0 612 792
+%%EndComments
+%%BeginProlog
+/top {
+  /Helvetica-Bold findfont 20 scalefont setfont
+  60 710 moveto show
+  /Helvetica findfont 12 scalefont setfont
+} bind def
+%%EndProlog
+%%Page: 1 1
+(TOP   /   1   /   Brother MFC-J870DW) top
+60 668 moveto (Red, green, blue, cyan, magenta, yellow) show
+1 0 0 setrgbcolor 60 620 66 36 rectfill
+0 1 0 setrgbcolor 138 620 66 36 rectfill
+0 0 1 setrgbcolor 216 620 66 36 rectfill
+0 1 1 setrgbcolor 294 620 66 36 rectfill
+1 0 1 setrgbcolor 372 620 66 36 rectfill
+1 1 0 setrgbcolor 450 620 66 36 rectfill
+0 setgray 60 580 moveto (Grayscale: black to white) show
+0 1 19 { /i exch def i 19 div setgray 60 i 23 mul add 540 23 28 rectfill } for
+0 setgray 60 500 moveto (Compare thin lines and fine text at normal and best quality.) show
+0.25 setlinewidth
+0 1 150 { /i exch def 60 i 3 mul add 448 moveto i 0.03 mul 36 rlineto stroke } for
+/Helvetica findfont 6 scalefont setfont
+60 426 moveto (6 pt   ABCDEFGHIJKLMNOPQRSTUVWXYZ    abcdefghijklmnopqrstuvwxyz    0123456789) show
+showpage
+%%Page: 2 2
+(TOP   /   2   /   Duplex check) top
+60 665 moveto (Long edge: turn the sheet like a book. This text should be upright.) show
+60 640 moveto (Short edge: flip the sheet like a calendar. This text should be upright.) show
+showpage
+%%EOF

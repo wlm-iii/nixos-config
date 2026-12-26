@@ -15,8 +15,7 @@
         drivers = with pkgs; [
           cups-filters
           cups-browsed
-          mfcj470dwlpr
-          mfcj470dw-cupswrapper
+          (pkgs.callPackage ./_pkgs/brother-mfc-j870dw { })
         ];
       };
     };
